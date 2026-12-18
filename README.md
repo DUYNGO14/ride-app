@@ -1,56 +1,61 @@
-# Welcome to your Expo app 👋
+# Kerb starter kit
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+The asset pack for **Kerb from Scratch**, the ReactBD course that builds Kerb, a ride, food and package
+delivery app, in React Native with Expo, one file at a time.
 
-## Get started
+These are the few things the course doesn't type: the icon fonts, the app icon and splash images, and the small
+scripts that build the icon font.
 
-1. Install dependencies
+## What's inside
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+assets/
+  fonts/     KerbSymbols, KerbSymbolsFill, KerbSymbolsLight, KerbSymbolsBold: the app's icon font
+  images/    the app icon, the splash icon, Android's adaptive icon layers and the web favicon
+scripts/
+  icons/     the scripts that build the icon font and its list of icon names
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+## Where this fits in the course
 
-### Other setup steps
+| In Video 1A | What happens |
+| --- | --- |
+| 7:51 | Lesson 1, "An empty folder", begins |
+| 9:47 | What's in this kit, and why it isn't typed |
+| 12:31 | Copy the kit into the new app |
+| 51:49 | Lesson 3 writes the icon names with `scripts/icons/gen-glyphs.js` |
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## How to use it
 
-## Learn more
+Follow lesson 1, "An empty folder". Once you've created the app and run `npm run reset-project`:
 
-To learn more about developing your project with Expo, look at the following resources:
+1. Copy this kit's `assets` folder over your `mobile/assets` folder, replacing the template's images.
+2. Copy this kit's `scripts` folder into your `mobile` folder.
+3. Delete the template's `mobile/assets/expo.icon` folder: the app icon comes from this kit.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Your `mobile` folder then looks like this:
 
-## Join the community
+```
+mobile/
+  assets/
+    fonts/
+    images/
+  scripts/
+    icons/
+  ...
+```
 
-Join our community of developers creating universal apps.
+In lesson 3, `node scripts/icons/gen-glyphs.js` writes the list of icon names the app uses.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## The course
+
+- YouTube: [ReactBD](https://www.youtube.com/@reactjsbd)
+- Full source code of the finished app: [Buy Me a Coffee](https://buymeacoffee.com/reactbd)
+- Website: [reactbd.com](https://reactbd.com)
+
+## Licences
+
+- The icon fonts are subsets of Google's Material Symbols Rounded, under the Apache License 2.0
+  (`assets/fonts/LICENSE-Material-Symbols.txt`).
+- The Kerb app icon and splash images are part of the course. Use them while you follow along; make your own for an
+  app you publish.
